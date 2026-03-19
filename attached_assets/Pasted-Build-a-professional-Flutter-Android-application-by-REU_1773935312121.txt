@@ -1,0 +1,147 @@
+Build a professional Flutter Android application by REUSING and IMPROVING an existing system.
+
+This app is based on an existing Flutter project that already integrates ThingSpeak API and environmental monitoring logic.
+
+You MUST follow the structure, logic, and features of the existing app while making the UI cleaner, modular, and production-ready.
+
+🔹 EXISTING SYSTEM DETAILS (IMPORTANT – FOLLOW THIS EXACTLY):
+
+* ThingSpeak Channel ID: 3016373
+
+* Read API Key: 352S3YASIH47C4EP
+
+* API URL format:
+  https://api.thingspeak.com/channels/3016373/feeds.json?api_key=352S3YASIH47C4EP
+
+* Sensor Mapping:
+  field1 → CO2
+  field2 → Temperature
+  field3 → Humidity
+  field4 → Smoke
+  field5 → Ammonia
+  field6 → Benzene
+  field7 → Dust
+  field8 → LPG
+
+* Already implemented features to KEEP:
+
+  * SensorData model parsing
+  * AQI calculation logic
+  * Hazard detection thresholds
+  * Multi-sensor warning system
+  * Unit conversion (metric + imperial)
+  * Historical data fetching
+  * CSV export logic
+  * Auto refresh system
+  * Settings (theme, language, font, refresh)
+  * Notifications system
+  * Graph visualization (line charts)
+
+🔹 YOUR TASK:
+
+Rebuild this app into a CLEAN and PROFESSIONAL version with improved structure and UI.
+
+🔹 REQUIREMENTS:
+
+1. Code Structure (VERY IMPORTANT)
+
+* Split into multiple files:
+
+  * models/sensor_model.dart
+  * services/api_service.dart
+  * providers/app_state.dart
+  * screens/home_screen.dart
+  * screens/graph_screen.dart
+  * screens/data_screen.dart
+  * screens/settings_screen.dart
+  * widgets/sensor_card.dart
+
+2. API & Data Handling
+
+* Fetch latest data from ThingSpeak
+* Fetch historical data (20–100 records)
+* Parse JSON properly
+* Handle loading + error states
+
+3. Dashboard UI (MODERN)
+
+* Grid-based sensor cards
+* Each card shows:
+
+  * Sensor name
+  * Value + unit
+  * Status (Safe / Warning / Danger)
+* Color-coded system:
+
+  * Green = safe
+  * Yellow = moderate
+  * Red = danger
+
+4. AQI & Hazard System
+
+* Reuse logic from original app
+* Show AQI status clearly
+* Show list of warnings with symptoms
+
+5. Graphs Screen
+
+* Line charts using fl_chart
+* Select sensor dynamically
+* Show last 24–100 readings
+* Smooth animations
+
+6. Data Table Screen
+
+* Show historical data in table
+* Sort by time
+* Export CSV
+
+7. Settings Screen
+
+* Theme: Light / Dark / System
+* Language support
+* Font size control
+* Auto-refresh toggle
+* Notification toggle
+
+8. Voice Feature
+
+* Implement Text-to-Speech (TTS)
+* Speak summary of all sensor values
+* Speak warnings
+
+9. Performance & UX
+
+* Use Provider for state management
+* Smooth animations
+* Responsive layout
+* Clean typography (Google Fonts)
+
+10. Advanced Improvements (IMPORTANT)
+
+* Remove unnecessary web-only dependencies (like dart:html if targeting APK)
+* Ensure compatibility with Android build
+* Optimize API calls (avoid excessive requests)
+
+11. Output Requirements
+
+* Provide FULL Flutter project code
+* Must run without errors
+* Must support:
+  flutter pub get
+  flutter run
+  flutter build apk
+
+🔹 FINAL GOAL:
+
+This app should look like a PROFESSIONAL IoT monitoring system used in real-world deployments, not a basic student project.
+
+Maintain all logic from the original system but improve:
+
+* UI/UX
+* Code structure
+* Performance
+
+Add comments for explanation (for viva).
+
+DO NOT skip any feature.
